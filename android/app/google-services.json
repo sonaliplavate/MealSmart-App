@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "860865345666",
+    "project_id": "mealsmart-b02c9",
+    "storage_bucket": "mealsmart-b02c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860865345666:android:08ff9338546f9f02b19c9b",
+        "android_client_info": {
+          "package_name": "com.example.mealsmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCttWfKeVwgMegJt12WZ_y88cFdNaOz5WQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
